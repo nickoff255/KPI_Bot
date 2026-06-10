@@ -1,0 +1,10 @@
+services:
+  kpi-bot:
+    build: .
+    container_name: kpi-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./google:/app/google:ro

@@ -1,0 +1,8 @@
+aiogram>=3.13,<4.0
+aiosqlite>=0.20,<1.0
+python-dotenv>=1.0,<2.0
+gspread>=6.1,<7.0
+google-auth>=2.35,<3.0
+google-api-python-client>=2.140,<3.0
+APScheduler>=3.10,<4.0
+openpyxl>=3.1,<4.0

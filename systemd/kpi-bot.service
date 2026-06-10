@@ -1,0 +1,17 @@
+[Unit]
+Description=KPI Bot Telegram service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=kpi-bot
+Group=kpi-bot
+WorkingDirectory=/opt/KPI_Bot
+EnvironmentFile=/opt/KPI_Bot/.env
+ExecStart=/opt/KPI_Bot/.venv/bin/python /opt/KPI_Bot/bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
